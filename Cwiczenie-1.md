@@ -1,3 +1,5 @@
+### **Program z moją implementacją tego ćwiczenia znajduje się w pliku `gradinet.py`**
+
 # Polecenie
 
 Ćw 1. (7 pkt), data oddania: do 18.10.2021 - Zagadnienie przeszukiwania i podstawowe podejścia do niego
