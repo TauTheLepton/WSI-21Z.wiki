@@ -1,4 +1,4 @@
-**Program z moją implementacją tego ćwiczenia znajduje się w pliku `gradinet.py`**
+**Program z moją implementacją tego ćwiczenia znajduje się w pliku `gradient.py`**
 
 # Polecenie
 
