@@ -1,5 +1,5 @@
-To wiki jest dokumentacją wszystkich projektów wykonanych na potrzeby przedmiotu WSI
+# **Dokumentacja projektów na przedmiot WSI**
 
-### [Ćwiczenie 1](https://github.com/TauTheLepton/WSI-21Z/wiki/Cwiczenie-1)
+### [Ćwiczenie 1 - Zagadnienie przeszukiwania i podstawowe podejścia do niego](https://github.com/TauTheLepton/WSI-21Z/wiki/Cwiczenie-1)
 
 Autor: Mateusz Palczuk
