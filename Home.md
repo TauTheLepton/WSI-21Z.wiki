@@ -1,5 +1,5 @@
-Welcome to the WSI-21Z wiki!
+To wiki jest dokumentacją wszystkich projektów wykonanych na potrzeby przedmiotu WSI
 
-# Spis treści
+### [Ćwiczenie 1](https://github.com/TauTheLepton/WSI-21Z/wiki/Cwiczenie-1)
 
-## [Ćwiczenie 1](https://github.com/TauTheLepton/WSI-21Z/wiki/%C4%86w-1)
+Autor: Mateusz Palczuk
