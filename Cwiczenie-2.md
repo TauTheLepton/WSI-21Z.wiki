@@ -58,6 +58,10 @@ Wyjściowa konfiguracja parametrów:
 
 **f(x, y) = x^2 - 30x + y^2 - 30y + 450**
 
+![](https://media.discordapp.net/attachments/899315140661481532/906931245542440960/unknown.png)
+
+**Poszukiwany punkt to [15 15] a wartość funkcji celu wynosi 0**
+
 Dla domyślnych parametrów otrzymałem następujące wyniki:
 
 - Punkt: [14.99044763 15.01434945]
