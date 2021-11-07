@@ -160,33 +160,8 @@ Algorytm zadziałał bardzo podobnie do poprzedniego przypadku.
 
 # Wnioski
 
-Jak wynika z przeprowadzonych przeze mnie eksperymentów, metoda gradientu prostego skutecznie znajduje minimum lokalne (może również znajdować maximum). Jednak dzieje się tak tylko wtedy, kiedy dobrze dobierzemy współczynnik uczenia. Generalnie im mniejszy tym lepszy, ale nie może być za mały, bo wtedy nakładamy sobie niepotrzebnie dodatkowe obliczenia. Kiedy współczynnik ten weźmiemy za duży, to metoda przestaje być zbieżna i zaczyna dawać bezsensowne wyniki. 
+Jak wynika z przeprowadzonych przeze mnie eksperymentów, algorytm ewolucyjny w odpowiednich warunkach potrafi skutecznie znaleźć minimum globalne funkcji nieznanej. Jednak w funkcjach bardzo złożonych jak Bird Function potrafi wpaść w minimum lokalne i nie umieć z niego przejść do minimum globalnego. 
 
-Metoda będzie zbiegać do minimum (lub maximum) najbliższego do punktu startowego, więc punkt startowy determinuje do czego metoda będzie zbiegać. Jeżeli ustawimy go bliżej minimum globalnego niż jakiegokolwiek innego minimum, to wtedy metoda znajdzie to minimum globalne. Zwykle jednak jak używamy takiej metody to nie znamy funkcji badanej, więc chcemy znaleźć to minimum. Wtedy nie możemy mieć pewności, że minimum znalezione przez tą metodę jest globalne. 
-
-***
-
-***
-
-***
-
-**DUMP**
-
-![](https://media.discordapp.net/attachments/899315140661481532/904424334205001728/Figure_1.png)
-
-Punkt -1.64594916 -3.0671146; 500000 iteracji
-
-![](https://media.discordapp.net/attachments/899315140661481532/904426480883343470/Figure_2.png)
-
-Punkt 4.59689873 3.24661434; 100000 iteracji
-
-### Bird function
-![](https://media.discordapp.net/attachments/899315140661481532/904887832336826368/Figure_3.png)
-
-Wynik:
-- Wartość funkcji celu -100.19841067696385
-- Punkt 4.53773806 3.30424548
-
-Parametry algorytmu: 
-
-1000000 iteracji; populacja początkowa rozmieszczona równo po przestrzeni; rozmiar populacji 20; wielkość turnieju 3; wielkość elity 2; sigma 0.1; prawdopodobieństwo mutacji 0.2; alpha 0.1; początek zakresu populacji początkowej -10; koniec zakresu populacji początkowej 10
+Odpowiednio dobrane parametry pomagają, na przykład ustawienie populacji początkowej równo na przestrzeni przeszukiwań zdecydowanie pomaga względem ustawienia wszystkich osobników w jednym miejscu. Zwiększanie liczby iteracji i wielkości populacji też pomaga, ale okupione jest to większym nakładem obliczeń i zużycia pamięci. Zwiększenie liczebności elity pomaga w eksploatacji, ale przeszkadza w eksploracji, czyli szukaniu innych obszarów, gdzie może znajdować się lepsze minimum. 
+Reszta parametrów ma pewne znaczenie, ale mniejsze.
+Algorytm ewolucyjny opiera się w dużej mierze na generacji liczb losowych (czy raczej pseudolosowych) więc kolejne wykonania tego samego programu z tymi samymi parametrami będzie się kończyć innym rezultatem. Tak więc zmiana reszty parametrów się przyćmiona przez ten efekt i nie da się jednoznacznie stwierdzić, że pewne wartości parametrów są lepsze od innych.
