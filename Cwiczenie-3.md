@@ -30,3 +30,14 @@ Przykładowe!! konfiguracje CPU-1 vs CPU-2:
 - (D=3, ab=False) vs (D=3, ab=False)
 - (D=3, ab=False) vs (D=3, ab=True)
 - (D=1, ab=False) vs (D=0, ab=False)
+
+# Eksperymenty
+
+Przykładowe!! konfiguracje CPU-1 vs CPU-2:
+- (D=9, ab=False) vs (D=9, ab=False) - pierwszy | po zmianie remis
+- (D=9, ab=False) vs (D=9, ab=True) - pierwszy | po zmianie remis
+- (D=9, ab=False) vs (D=3, ab=False) - pierwszy | po zmianie remis
+- (D=3, ab=False) vs (D=9, ab=True) - pierwszy | po zmianie drugi
+- (D=3, ab=False) vs (D=3, ab=False) - remis | po zmianie drugi
+- (D=3, ab=False) vs (D=3, ab=True) - remis | po zmianie drugi
+- (D=1, ab=False) vs (D=0, ab=False)
