@@ -33,11 +33,19 @@ Przykładowe!! konfiguracje CPU-1 vs CPU-2:
 
 # Eksperymenty
 
-Przykładowe!! konfiguracje CPU-1 vs CPU-2:
+Konfiguracje CPU-1 vs CPU-2:
 - (D=9, ab=False) vs (D=9, ab=False) - pierwszy | po zmianie remis
 - (D=9, ab=False) vs (D=9, ab=True) - pierwszy | po zmianie remis
 - (D=9, ab=False) vs (D=3, ab=False) - pierwszy | po zmianie remis
 - (D=3, ab=False) vs (D=9, ab=True) - pierwszy | po zmianie drugi
 - (D=3, ab=False) vs (D=3, ab=False) - remis | po zmianie drugi
 - (D=3, ab=False) vs (D=3, ab=True) - remis | po zmianie drugi
-- (D=1, ab=False) vs (D=0, ab=False)
+- (D=1, ab=False) vs (D=0, ab=False) - prawie zawsze wygrywa pierwszy, choć czasami też drugi | po zmianie tylko pierwszy albo remis
+
+Adnotacja do _po zmianie_, dodałem w funkcji heurystycznej dodatkowe 5 punktów za to, że dany gracz wygrał, a nie tylko zremisował, bo wydawało mi się, że algorytm się wtedy lepiej zachowuje. 
+
+Na podstawie przeprowadzonych eksperymentów można stwierdzić, że algorytm MiniMax zachowuje się w sposób deterministyczny, można to też było wywnioskować z jego analizy, ale teraz mamy już pewność. Żaden element nie jest losowy, więc musi się zachowywać deterministycznie. Algorytm zachowuje się tak dobrze jak dużo wie, czyli jak daleko może przeszukać drzewo. Jeżeli więc dobierzemy głębokość przeszukiwania na 1, albo zadamy mu generowanie ruchów losowych to można z nim wygrać, ale jeżeli ustawimy głębokość na 2 albo i więcej to algorytm zawsze będzie potrafił zablokować nasz ruch kończący. Z tą świadomością gra z takim botem nie ma sensu, gramy przecież po to, żeby wygrać, albo się dobrze bawić, a z botem mamy pewność, że nie osiągniemy żadnego z powyższych. 
+
+Wracając do pracy samego algorytmu to dodanie odcinania alfa-beta nie zmienia w algorytmie nic poza tym, że nie przeszukuje on części drzewa gdzie i tak wiemy, ze nie znajduje się optymalne rozwiązanie, wiec szukanie tam jest bezcelowe. 
+
+Gra algorytmu podejmującego optymalne decyzje z algorytmem jedynie losującym ruchy jest bezsensowna, bo ten pierwszy zawsze wygra.
