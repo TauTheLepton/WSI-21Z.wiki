@@ -6,4 +6,6 @@
 
 ### [Ćwiczenie 3 - Dwuosobowe gry deterministyczne](https://github.com/TauTheLepton/WSI-21Z/wiki/Cwiczenie-3)
 
+### [Ćwiczenie 4 - Regresja i klasyfikacja](https://github.com/TauTheLepton/WSI-21Z/wiki/Cwiczenie-4)
+
 Autor: Mateusz Palczuk
