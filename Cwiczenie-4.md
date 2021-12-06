@@ -69,5 +69,5 @@ Zostało to dobrze pokazane w ostatniej tabelce na tej stronie.
 
 | Dane do testu | Skuteczność | Średni błąd |
 | ----- | ----- | ----- |
-| Dane testowe | ~26% | ~1.568 |
+| Dane testowe | ~28% | ~1.687 |
 | Dane uczące | ~29% | ~1.659 |
