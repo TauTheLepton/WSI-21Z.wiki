@@ -54,3 +54,20 @@ Wtedy model nauczyłby się przewidywać każdej klasy na odpowiednim poziomie d
 W mojej implementacji średnia skuteczność 5-krotnej walidacji krzyżowej dawała średnio o 2 pkt procentowe lepsze wyniki (8%).
 Najprawdopodobniej wynikało to z faktu, że model budował się częściowo na każdej części danych (wynikowo na wszystkich danych), a nie tylko na 60% tych danych.
 Skutkowało to, średnio, lepszym dopasowaniem modelu do rzeczywistości i zależności zachodzącymi miedzy parametrami próbek.
+
+K-krotna walidacja krzyżowa ma również tą zaletę, że model średnio jest lepiej dopasowany do wszystkich danych, ma więcej danych do uczenia, więc jeżeli testy by przeprowadzać na danych uczących to wyniki nie będą tak dużo lepsze jak na danych testowych.
+Zostało to dobrze pokazane w ostatniej tabelce na tej stronie. 
+
+**Metoda weryfikacji modelu: Zbiór treningowy i testowy (60/40)**
+
+| Dane do testu | Skuteczność | Średni błąd |
+| ----- | ----- | ----- |
+| Dane testowe | ~26% | ~1.568 |
+| Dane uczące | ~33% | ~1.496 |
+
+**Metoda weryfikacji modelu: 5-krotna walidacja krzyżowa**
+
+| Dane do testu | Skuteczność | Średni błąd |
+| ----- | ----- | ----- |
+| Dane testowe | ~26% | ~1.568 |
+| Dane uczące | ~29% | ~1.659 |
