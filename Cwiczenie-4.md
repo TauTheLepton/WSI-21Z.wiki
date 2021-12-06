@@ -49,3 +49,8 @@ Algorytm nawet w mojej implementacji działa nieźle, bo z wyższą skutecznośc
 Wyniki jakie za jego pomocą można uzyskać są zaskakująco dobre jak na taki prosty i wychodzący z błędnych założeń (o niezależności parametrów próbek) algorytm.
 
 Do zbudowania najlepszego modelu najlepiej by było pobrać, proporcjonalnie do ich występowania z zbiorze początkowym, po równo próbek z każdej klasy.
+Wtedy model nauczyłby się przewidywać każdej klasy na odpowiednim poziomie do jej częstości występowania.
+
+W mojej implementacji średnia skuteczność 5-krotnej walidacji krzyżowej dawała średnio o 2 pkt procentowe lepsze wyniki (8%).
+Najprawdopodobniej wynikało to z faktu, że model budował się częściowo na każdej części danych (wynikowo na wszystkich danych), a nie tylko na 60% tych danych.
+Skutkowało to, średnio, lepszym dopasowaniem modelu do rzeczywistości i zależności zachodzącymi miedzy parametrami próbek.
