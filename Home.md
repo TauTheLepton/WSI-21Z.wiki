@@ -8,4 +8,6 @@
 
 ### [Ćwiczenie 4 - Regresja i klasyfikacja](https://github.com/TauTheLepton/WSI-21Z/wiki/Cwiczenie-4)
 
+### [Ćwiczenie 5 - Sztuczne sieci neuronowe](https://github.com/TauTheLepton/WSI-21Z-CW5/wiki)
+
 Autor: Mateusz Palczuk
