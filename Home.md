@@ -10,4 +10,6 @@
 
 ### [Ćwiczenie 5 - Sztuczne sieci neuronowe](https://github.com/TauTheLepton/WSI-21Z-CW5/wiki)
 
+### [Ćwiczenie 6 - Uczenie się ze wzmocnieniem](https://github.com/TauTheLepton/WSI-21Z/wiki/Cwiczenie-6)
+
 Autor: Mateusz Palczuk
