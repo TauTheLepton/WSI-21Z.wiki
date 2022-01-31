@@ -12,4 +12,6 @@
 
 ### [Ćwiczenie 6 - Uczenie się ze wzmocnieniem](https://github.com/TauTheLepton/WSI-21Z/wiki/Cwiczenie-6)
 
+### [Ćwiczenie 7 - Modele bayesowskie](https://github.com/TauTheLepton/WSI-21Z/wiki/Cwiczenie-7)
+
 Autor: Mateusz Palczuk
